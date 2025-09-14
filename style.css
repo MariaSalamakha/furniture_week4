@@ -1,0 +1,101 @@
+body {
+    background-color: #faf1e6;
+}
+.heading {
+    display: flex;
+    justify-content: center;
+}
+h1, h3 {
+    font-family: "Dancing Script", cursive;
+    font-weight: 700;
+    font-size: 55px;
+}
+.one {
+    background-image: url(PictureOne.jpeg);
+}
+.two {
+    background-image: url(PictureTwo.jpeg);
+}
+.three {
+    background-image: url(PictureThree.jpeg);
+}
+.four {
+    background-image: url(PictureFour.jpeg);
+}
+.five {
+    background-image: url(PictureFive.jpeg);
+}
+.six {
+    background-image: url(PictureSix.jpeg);
+}
+
+.item {
+    background-size: cover;
+    height: 90vh;
+    background-position: center;
+    flex: 1;
+    font-family: "Dancing Script", cursive;
+    margin: 5px;
+    position: relative;
+}
+.container {
+    display: flex;
+}
+h4, .par, .price {
+    position: absolute;
+    background-color: #ffff;
+    color: #000000;
+}
+h4 {
+    top: 15px;
+    left: 40px;
+    opacity: 0;
+}
+.par {
+    top: 100px;
+    left: 40px;
+    font-size: 0;
+}
+.price {
+    bottom: 40px;
+    left: 40px;
+    opacity: 0;
+}
+.selected {
+    flex: 4;
+}
+.selected H4 {
+    font-size: 40px;
+    transition: all 1s ease-in;
+    opacity: 1;
+}
+.selected .par {
+    font-size: 20px;
+    transition: all 1s ease-in;
+}
+.selected .price {
+    font-size: 30px;
+    transition: all 1s ease-in;
+    opacity: 1;
+}
+
+label {
+    font-family: "Dancing Script", cursive;
+    font-weight: 700;
+    font-size: 30px;
+}
+.btn {
+    background-color: #00adb5;
+    font-size: 30px;
+    font-family: "Dancing Script", cursive;
+    flex: 1;
+    border-radius: 5px;
+}
+.text-input {
+    background-color: #faf1e6;
+    border: none;
+    padding: 15px 20px;
+}
+
+
+
